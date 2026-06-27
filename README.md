@@ -2,7 +2,7 @@
 
 # Sopas03
 
-### Ingeniera Física Industrial · Future Data Analyst ·
+### Physics Engineer · Future Data Analyst ·
 
 </div>
 
