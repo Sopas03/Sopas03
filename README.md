@@ -10,11 +10,11 @@
 
 ## About me :O
 
-Hey! Soy Sopas, una **Ingeniera Física Industrial** interesada en continuar con el camino del **análisis de datos y la analítica avanzada**.
+Hey! Soy Sopas, una **Ingeniera Física Industrial** interesada en continuar el camino del **análisis de datos y la analítica avanzada**.
 
-Fuera del mundo digital me encontrarás **cantando** aunque nadie me lo pida, **dibujando**, perdiendo horas felizmente en bazares sin comprar nada, o preparando un **cold brew sin azúcar** mientras escucho música 
+Fuera del mundo digital me encontrarás **cantando** aunque nadie me lo pida, **dibujando**, perdiendo horas felizmente en bazares sin comprar nada, o tomando un **cold brew sin azúcar** mientras escucho música 
 
-Oh, y amo profundamente a los **gatos, los pandas y a Snoopy** 
+Adoro con todo mi ser a los **gatos, los pandas y a Snoopy** 
 
 ---
 
@@ -56,7 +56,7 @@ Currently    → Leveling up in SQL & Python for data analytics
 
 ---
 
-## 🎌 My Anime List (Top 3)
+##  My Anime List (Top 3)
 
 <table>
 <tr>
@@ -78,7 +78,7 @@ Currently    → Leveling up in SQL & Python for data analytics
 
 ---
 
-## 🌸 Words I Live By *(Studio Ghibli Edition)*
+## Words I Live By *(Studio Ghibli Edition)*
 
 > *"We each need to find our own inspiration. Sometimes it's not easy."*
 > — **Ursula**, *Kiki's Delivery Service* (Dir. Hayao Miyazaki, Studio Ghibli, 1989)
