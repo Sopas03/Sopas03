@@ -1,6 +1,6 @@
 <div align="center">
 
-#  Sophi Zaragoza
+# Sopas03
 
 ### Ingeniera Física Industrial · Future Data Analyst ·
 
@@ -67,7 +67,7 @@ Currently    → Leveling up in SQL & Python for data analytics
 <tr>
 <td align="center">🥈</td>
 <td><strong>Frieren: Beyond Journey's End</strong><br><em>Sousou no Frieren</em></td>
-<td>Sobre el tiempo, el aprendizaje lento y encontrar significado en el camino. Es increíble con mensajes preciosos y visualmente bello.</td>
+<td>Sobre el tiempo, el aprendizaje lento y encontrar significado en el camino. Es increíble, con mensajes preciosos y visualmente bello.</td>
 </tr>
 <tr>
 <td align="center">🥉</td>
